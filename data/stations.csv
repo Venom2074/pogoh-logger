@@ -1,7 +1,7 @@
 station_id,name,lat,lon,capacity
 1,Pierce St & Summerlea St,40.456598,-79.932147,19
 2,Eliza Furnace Trail & Swineburne St,40.42583,-79.953476,15
-3,Centre Ave & Addison St,40.4445,-79.978292,15
+3,Centre Ave & Addison St,40.4445,-79.978292,0
 4,Burns White Center at 3 Crossings,40.456379,-79.980205,15
 5,Allegheny Station,40.448301,-80.018007,19
 6,10th St & Penn Ave,40.444603,-79.995819,15
