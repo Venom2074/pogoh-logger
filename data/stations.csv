@@ -53,7 +53,7 @@ station_id,name,lat,lon,capacity
 52,Bedford Ave & Memory Ln,40.448365,-79.97823,19
 53,Centre Ave & Heldman St,40.442833,-79.981646,19
 54,W Ohio St & Brighton Rd,40.452513,-80.01379,19
-55,Brighton Rd & Pennsylvania Ave,40.456356,-80.015368,19
+55,Brighton Rd & Pennsylvania Ave,40.456356,-80.015368,0
 56,Rosetta St & N Aiken Ave,40.466997,-79.935242,15
 57,52nd St & Butler St,40.480274,-79.954344,19
 58,W North Ave & Federal St,40.455277,-80.006981,19
